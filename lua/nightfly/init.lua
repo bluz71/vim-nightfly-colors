@@ -343,6 +343,7 @@ M.style = function()
     highlight(0, "Cursor", { fg = bg, bg = cadet_blue })
   end
   highlight(0, "lCursor", { fg = bg, bg = cadet_blue })
+  highlight(0, "MCursor", { fg = bg, bg = orchid })
   highlight(0, "CursorLineNr", { bg = dark_blue, fg = blue })
   highlight(0, "CursorColumn", { bg = dark_blue })
   highlight(0, "CursorLine", { bg = dark_blue })
